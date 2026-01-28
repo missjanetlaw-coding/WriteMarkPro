@@ -1,0 +1,7 @@
+{
+  "name": "WriteMark AI",
+  "description": "An intelligent writing assistant for teachers to grade student work based on standardized rubrics using text or camera input.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
